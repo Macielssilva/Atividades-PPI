@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Responsivo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ececec;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+
+    width:900px;
+    height:650px;
+    background:#fff;
+    padding:8px;
+
+    display:grid;
+    gap:5px;
+
+    grid-template-columns:150px 1fr 150px;
+    grid-template-rows:60px 45px 1fr 45px 40px;
+
+    grid-template-areas:
+    "header header header"
+    "left banner right"
+    "left main right"
+    "left low right"
+    "footer footer footer";
+
+}
+
+.box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    border:2px solid white;
+}
+
+.header{grid-area:header;background:#f5b400;}
+.banner{grid-area:banner;background:#df4638;}
+.left{grid-area:left;background:#14a653;}
+.main{grid-area:main;background:#4b7fe5;}
+.right{grid-area:right;background:#f5b400;}
+.low{grid-area:low;background:#14a653;}
+.footer{grid-area:footer;background:#4b7fe5;}
+
+/* RESPONSIVO */
+
+@media screen and (max-width:768px){
+
+.container{
+
+    width:320px;
+    height:700px;
+
+    grid-template-columns:1fr;
+    grid-template-rows:
+    60px
+    45px
+    45px
+    1fr
+    45px
+    45px
+    40px;
+
+    grid-template-areas:
+    "header"
+    "banner"
+    "left"
+    "main"
+    "right"
+    "low"
+    "footer";
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="box header">Header</div>
+
+<div class="box banner">Banner</div>
+
+<div class="box left">Left Aside</div>
+
+<div class="box main">Main Content</div>
+
+<div class="box right">Right Aside</div>
+
+<div class="box low">Low Content</div>
+
+<div class="box footer">Footer</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Flexbox</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100vw;
+    height:100vh;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ================= TOPO ================= */
+
+.topo{
+    height:18vh;
+    background:#2b2b2b;
+    display:flex;
+    align-items:center;
+    padding-left:40px;
+    gap:20px;
+}
+
+.circulo{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#0dc7c7;
+}
+
+/* ================= PARTE INFERIOR ================= */
+
+.principal{
+    flex:1;
+    display:flex;
+}
+
+/* Navegação */
+
+nav{
+    width:23%;
+    background:#ff8a2d;
+    color:white;
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    padding-top:20px;
+}
+
+/* Área da direita */
+
+.conteudo{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Cabeçalho */
+
+header{
+    height:90px;
+    background:#12a9df;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-weight:bold;
+}
+
+/* Conteúdo */
+
+main{
+    flex:1;
+    background:#6551a8;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    color:white;
+    font-weight:bold;
+    padding-top:20px;
+}
+
+/* Rodapé */
+
+footer{
+    height:90px;
+    background:#1496c8;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="topo">
+
+        <div class="circulo"></div>
+        <div class="circulo"></div>
+        <div class="circulo"></div>
+
+    </div>
+
+    <div class="principal">
+
+        <nav>
+            NAVEGAÇÃO
+        </nav>
+
+        <div class="conteudo">
+
+            <header>
+                CABEÇALHO
+            </header>
+
+            <main>
+                CONTEÚDO
+            </main>
+
+            <footer>
+                RODAPÉ
+            </footer>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

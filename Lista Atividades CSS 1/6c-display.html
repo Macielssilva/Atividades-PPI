@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>6c-display</title>
+
+<style>
+
+.container{
+    width:500px;
+    height:350px;
+    border:1px solid black;
+    margin:auto;
+    position:relative;
+}
+
+.box1,.box2,.box3,.box4,.box5{
+    width:70px;
+    height:50px;
+    position:absolute;
+    text-align:center;
+    line-height:50px;
+    color:black;
+}
+
+.box1{
+    background:red;
+    top:10px;
+    left:10px;
+}
+
+.box2{
+    background:yellow;
+    top:10px;
+    right:10px;
+}
+
+.box3{
+    background:green;
+    bottom:10px;
+    right:10px;
+}
+
+.box4{
+    background:blue;
+    bottom:10px;
+    left:10px;
+}
+
+.box5{
+    background:magenta;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box1">box1</div>
+
+    <div class="box2">box2</div>
+
+    <div class="box3">box3</div>
+
+    <div class="box4">box4</div>
+
+    <div class="box5">box5</div>
+
+</div>
+
+<p><b>Explicação:</b> Foi utilizada a propriedade <b>position: absolute</b> para posicionar as caixas. As boxes 1, 2, 3 e 4 foram colocadas nos quatro cantos da área utilizando <b>top</b>, <b>bottom</b>, <b>left</b> e <b>right</b>. A box5 foi centralizada usando <b>top:50%</b>, <b>left:50%</b> e <b>transform: translate(-50%, -50%)</b>, fazendo com que ela fique exatamente no centro da área.</p>
+
+</body>
+</html>

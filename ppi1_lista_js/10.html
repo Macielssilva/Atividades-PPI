@@ -1,0 +1,40 @@
+// Selecionando os elementos
+const botao = document.getElementById("alertButton");
+const input = document.getElementById("textInput");
+const div = document.getElementById("hoverDiv");
+const select = document.getElementById("colorSelect");
+
+// a) Clique no botão
+botao.addEventListener("click", function () {
+    alert("Botão clicado!");
+});
+
+// b) Exibir cada tecla digitada no console
+input.addEventListener("keydown", function (event) {
+    console.log(event.key);
+});
+
+// c) Mudar a cor de fundo ao focar
+input.addEventListener("focus", function () {
+    input.style.backgroundColor = "yellow";
+});
+
+// d) Restaurar a cor ao sair do campo
+input.addEventListener("blur", function () {
+    input.style.backgroundColor = "";
+});
+
+// e) Mudar a cor da div ao passar o mouse
+div.addEventListener("mouseover", function () {
+    div.style.backgroundColor = "lightblue";
+});
+
+// f) Restaurar a cor da div ao tirar o mouse
+div.addEventListener("mouseout", function () {
+    div.style.backgroundColor = "";
+});
+
+// g) Alterar a cor de fundo da página conforme a opção escolhida
+select.addEventListener("change", function () {
+    document.body.style.backgroundColor = select.value;
+});

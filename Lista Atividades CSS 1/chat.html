@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Chat</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+}
+
+.chat{
+    width:400px;
+    margin:auto;
+    background:white;
+    border:1px solid #ccc;
+    padding:15px;
+}
+
+.msg{
+    width:90%;
+    border:1px solid #ccc;
+    border-radius:8px;
+    padding:10px;
+    margin:15px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+.recebida{
+    float:left;
+    background:white;
+}
+
+.enviada{
+    float:right;
+    background:#ccffcc;
+}
+
+.nome{
+    font-size:14px;
+    color:gray;
+}
+
+.foto{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+
+.esquerda{
+    float:left;
+    margin-right:10px;
+}
+
+.direita{
+    float:right;
+    margin-left:10px;
+}
+
+.hora{
+    position:absolute;
+    right:10px;
+    bottom:5px;
+    color:gray;
+    font-size:12px;
+}
+
+.limpar{
+    clear:both;
+}
+
+textarea{
+    width:100%;
+    height:80px;
+    margin-top:20px;
+}
+
+button{
+    float:right;
+    margin-top:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="chat">
+
+    <div class="nome">Pedro Silva</div>
+    <div class="msg recebida">
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="foto esquerda">
+        <p>Olá, tudo bem?</p>
+        <div class="hora">00:50</div>
+    </div>
+
+    <div class="limpar"></div>
+
+    <div class="nome">Eu</div>
+    <div class="msg enviada">
+        <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" class="foto direita">
+        <p>Estou bem sim, e você?</p>
+        <div class="hora">00:55</div>
+    </div>
+
+    <div class="limpar"></div>
+
+    <div class="nome">Pedro Silva</div>
+    <div class="msg recebida">
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="foto esquerda">
+        <p>Vamos sair hoje? Lorem ipsum dolor sit amet.</p>
+        <div class="hora">01:01</div>
+    </div>
+
+    <div class="limpar"></div>
+
+    <div class="nome">Eu</div>
+    <div class="msg enviada">
+        <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" class="foto direita">
+        <p>Criatura...</p>
+        <div class="hora">01:05</div>
+    </div>
+
+    <div class="limpar"></div>
+
+    <textarea placeholder="Digite sua mensagem"></textarea>
+
+    <button>Enviar</button>
+
+    <div class="limpar"></div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Dados em JavaScript</title>
+</head>
+<body>
+
+    <h1>Tipos de Dados em JavaScript</h1>
+
+    <button id="btnExecutar" onclick="executar()">Executar Script</button>
+
+    <h2>Tipos das Variáveis</h2>
+
+    <p id="pstring"></p>
+    <p id="pnumero"></p>
+    <p id="pboolean"></p>
+    <p id="pundefined"></p>
+    <p id="pnull"></p>
+    <p id="pobject"></p>
+    <p id="parray"></p>
+
+    <h2>Operações entre Tipos</h2>
+
+    <p id="op1"></p>
+    <p id="op2"></p>
+    <p id="op3"></p>
+    <p id="op4"></p>
+
+    <script>
+        function executar() {
+
+            // Declaração das variáveis
+            let texto = "Olá";
+            let numero = 10;
+            let booleano = true;
+            let indefinido;
+            let nulo = null;
+            let objeto = {
+                nome: "Maciel",
+                idade: 20
+            };
+            let array = [1, 2, 3, 4];
+
+            // Exibir o tipo de cada variável
+            document.getElementById("pstring").innerText =
+                "String: " + texto + " | typeof = " + typeof texto;
+
+            document.getElementById("pnumero").innerText =
+                "Number: " + numero + " | typeof = " + typeof numero;
+
+            document.getElementById("pboolean").innerText =
+                "Boolean: " + booleano + " | typeof = " + typeof booleano;
+
+            document.getElementById("pundefined").innerText =
+                "Undefined: " + indefinido + " | typeof = " + typeof indefinido;
+
+            document.getElementById("pnull").innerText =
+                "Null: " + nulo + " | typeof = " + typeof nulo +
+                " (Em JavaScript retorna 'object', um comportamento histórico da linguagem.)";
+
+            document.getElementById("pobject").innerText =
+                "Object: " + JSON.stringify(objeto) + " | typeof = " + typeof objeto;
+
+            document.getElementById("parray").innerText =
+                "Array: " + array + " | typeof = " + typeof array +
+                " (Arrays também são considerados objetos.)";
+
+            // Operações entre tipos
+            let r1 = texto + numero;
+            let r2 = booleano * numero;
+            let r3 = numero + booleano;
+            let r4 = texto + booleano;
+
+            // Mostrar no console
+            console.log("String + Number =", r1);
+            console.log("Boolean * Number =", r2);
+            console.log("Number + Boolean =", r3);
+            console.log("String + Boolean =", r4);
+
+            // Mostrar na página
+            document.getElementById("op1").innerText =
+                "String + Number = " + r1 +
+                " → O número é convertido para texto e ocorre concatenação.";
+
+            document.getElementById("op2").innerText =
+                "Boolean * Number = " + r2 +
+                " → O valor true equivale a 1, então 1 × 10 = 10.";
+
+            document.getElementById("op3").innerText =
+                "Number + Boolean = " + r3 +
+                " → O valor true é convertido para 1, então 10 + 1 = 11.";
+
+            document.getElementById("op4").innerText =
+                "String + Boolean = " + r4 +
+                " → O boolean é convertido em texto e ocorre concatenação.";
+        }
+    </script>
+
+</body>
+</html>

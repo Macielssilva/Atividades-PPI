@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O que é JavaScript?</title>
+</head>
+<body>
+
+    <h1 id="titulo">O que é JavaScript?</h1>
+
+    <p id="explicacao">
+        O JavaScript foi criado em 1995 por Brendan Eich com o objetivo de tornar as páginas da web mais dinâmicas e interativas.
+        Inicialmente, era utilizado apenas no navegador para validar formulários, criar animações e responder às ações do usuário.
+        Atualmente, também pode ser executado no servidor por meio de tecnologias como o Node.js, permitindo desenvolver aplicações completas utilizando a mesma linguagem.
+    </p>
+
+    <p id="navegadorServidor">
+        A principal diferença entre a execução no navegador e no servidor é que, no navegador, o JavaScript manipula elementos da página,
+        interage com o usuário e acessa recursos disponibilizados pelo navegador. Já no servidor, o JavaScript executa processos como acesso
+        a bancos de dados, autenticação de usuários, criação de APIs e processamento de informações antes de enviá-las ao cliente.
+    </p>
+
+    <p id="sandbox">
+        O navegador executa o JavaScript dentro de um ambiente chamado <strong>sandbox</strong>, que limita o acesso ao sistema operacional
+        para proteger o computador do usuário. Dessa forma, o código não pode acessar livremente arquivos, programas ou recursos do sistema
+        sem autorização.
+    </p>
+
+    <p id="objetosGlobais">
+        Alguns dos principais objetos globais do JavaScript são:
+        <strong>document</strong>, utilizado para acessar e modificar elementos da página;
+        <strong>console</strong>, usado para exibir mensagens de depuração no console do navegador;
+        e <strong>alert</strong>, responsável por mostrar caixas de mensagem ao usuário.
+    </p>
+
+    <h2 id="tituloHora">Hora atual</h2>
+    <p id="hora"></p>
+
+    <script>
+        // Mensagem no console
+        console.log("Página sobre JavaScript carregada com sucesso!");
+
+        // Saudação ao carregar a página
+        alert("Olá! Bem-vindo à página sobre JavaScript.");
+
+        // Exibir a hora atual
+        const agora = new Date();
+        document.getElementById("hora").innerHTML =
+            "Hora atual: " + agora.toLocaleTimeString("pt-BR");
+    </script>
+
+</body>
+</html>

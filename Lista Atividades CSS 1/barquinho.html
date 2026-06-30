@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barquinho Animado</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+}
+
+.ceu{
+    position:relative;
+    width:100vw;
+    height:100vh;
+    background:linear-gradient(to bottom,#cdefff,#edf9ff);
+}
+
+/* ---------------- NUVEM ---------------- */
+
+.nuvem{
+    position:absolute;
+    top:60px;
+    left:-250px;
+    width:120px;
+    height:45px;
+    background:white;
+    border-radius:50px;
+    box-shadow:
+        30px -18px 0 10px white,
+        70px -10px 0 8px white,
+        100px 0 0 white;
+    animation:moverNuvem 28s linear infinite;
+}
+
+@keyframes moverNuvem{
+    from{
+        left:-250px;
+    }
+    to{
+        left:110%;
+    }
+}
+
+/* ---------------- BARCO ---------------- */
+
+.barco{
+    position:absolute;
+    bottom:165px;
+    left:-120px;
+    width:95px;
+    z-index:10;
+
+    animation:
+        navegar 18s linear infinite,
+        balancar 2s ease-in-out infinite;
+}
+
+.barco svg{
+    width:100%;
+    display:block;
+}
+
+@keyframes navegar{
+    from{
+        left:-120px;
+    }
+    to{
+        left:110%;
+    }
+}
+
+@keyframes balancar{
+    0%{
+        transform:rotate(-5deg);
+    }
+
+    50%{
+        transform:rotate(5deg);
+    }
+
+    100%{
+        transform:rotate(-5deg);
+    }
+}
+
+/* ---------------- MAR ---------------- */
+
+.mar{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:220px;
+    background:#355cff;
+    overflow:hidden;
+}
+
+.mar::before,
+.mar::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:200%;
+    height:80px;
+
+    left:-50%;
+
+    background:
+    radial-gradient(circle at 50% 0,
+    rgba(255,255,255,.6) 15px,
+    transparent 16px);
+
+    background-size:60px 40px;
+
+    animation:ondas 5s linear infinite;
+}
+
+.mar::before{
+    top:-12px;
+}
+
+.mar::after{
+    top:10px;
+    opacity:.4;
+    animation-duration:8s;
+}
+
+@keyframes ondas{
+
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(-60px);
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="ceu">
+
+    <div class="nuvem"></div>
+
+    <div class="barco">
+
+        <svg viewBox="0 0 120 120">
+
+            <!-- Casco -->
+            <path
+                d="M20 82
+                   Q60 95 95 74
+                   Q90 105 25 100 Z"
+                fill="white"
+                stroke="black"
+                stroke-width="4"/>
+
+            <!-- Mastro -->
+            <line
+                x1="55"
+                y1="25"
+                x2="55"
+                y2="80"
+                stroke="black"
+                stroke-width="4"/>
+
+            <!-- Vela -->
+            <path
+                d="M55 25
+                   Q83 45 82 78
+                   Q55 78 36 65
+                   Q52 56 55 25Z"
+                fill="#14A9FF"
+                stroke="black"
+                stroke-width="4"/>
+
+            <!-- Bandeira -->
+            <path
+                d="M55 25
+                   L42 18
+                   L58 18
+                   Z"
+                fill="white"
+                stroke="black"
+                stroke-width="4"/>
+
+        </svg>
+
+    </div>
+
+    <div class="mar"></div>
+
+</div>
+
+</body>
+</html>

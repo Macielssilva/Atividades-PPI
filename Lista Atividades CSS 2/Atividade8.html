@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Responsivo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#f2f2f2;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    display:grid;
+    gap:5px;
+
+    grid-template-columns:30px 2fr 1fr 1fr;
+    grid-template-rows:70px 70px 70px 70px;
+
+    grid-template-areas:
+    "menu topo topo direita"
+    "menu rosa azul direita"
+    "menu baixo baixo baixo";
+}
+
+.box{
+    border-radius:4px;
+}
+
+/* Menu lateral */
+
+.menu{
+    grid-area:menu;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:center;
+    background:white;
+}
+
+.circulo{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+}
+
+.c1{background:#ff9d6c;}
+.c2{background:#c8d28a;}
+.c3{background:#d7c6e9;}
+.c4{background:#ff8b00;}
+
+/* Blocos */
+
+.topo{
+    grid-area:topo;
+    background:#b9c9df;
+}
+
+.direita{
+    grid-area:direita;
+    background:#f5ba2e;
+}
+
+.rosa{
+    grid-area:rosa;
+    background:#d9b3b3;
+}
+
+.azul{
+    grid-area:azul;
+    background:#d3e4e5;
+}
+
+.baixo{
+    grid-area:baixo;
+    background:#efb39f;
+}
+
+.verde{
+    background:#c6d67b;
+    grid-column:3/5;
+    grid-row:3;
+}
+
+/* Responsivo */
+
+@media screen and (max-width:500px){
+
+.container{
+
+    grid-template-columns:1fr;
+
+    grid-template-rows:
+    auto
+    70px
+    70px
+    70px
+    70px
+    70px
+    70px;
+
+    grid-template-areas:
+    "menu"
+    "topo"
+    "direita"
+    "rosa"
+    "azul"
+    "baixo"
+    "verde";
+
+}
+
+.menu{
+    flex-direction:row;
+    height:50px;
+}
+
+.verde{
+    grid-column:auto;
+    grid-row:auto;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="menu">
+        <div class="circulo c1"></div>
+        <div class="circulo c2"></div>
+        <div class="circulo c3"></div>
+        <div class="circulo c4"></div>
+    </div>
+
+    <div class="box topo"></div>
+
+    <div class="box direita"></div>
+
+    <div class="box rosa"></div>
+
+    <div class="box azul"></div>
+
+    <div class="box baixo"></div>
+
+    <div class="box verde"></div>
+
+</div>
+
+</body>
+</html>

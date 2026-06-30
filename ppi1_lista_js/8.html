@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alteração de Cores</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        .container{
+            display: flex;
+            gap: 10px;
+        }
+
+        .box{
+            width: 170px;
+            height: 130px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            padding-bottom: 10px;
+            font-size: 28px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+
+    <script>
+        const caixas = document.querySelectorAll(".box");
+
+        function corAleatoria() {
+            const letras = "0123456789ABCDEF";
+            let cor = "#";
+
+            for (let i = 0; i < 6; i++) {
+                cor += letras[Math.floor(Math.random() * 16)];
+            }
+
+            return cor;
+        }
+
+        function trocarCores() {
+            caixas.forEach(caixa => {
+                const cor = corAleatoria();
+                caixa.style.backgroundColor = cor;
+                caixa.textContent = cor.substring(1);
+            });
+        }
+
+        // Gera cores ao carregar a página
+        trocarCores();
+
+        // Troca as cores ao pressionar a barra de espaço
+        document.addEventListener("keydown", function(event) {
+            if (event.code === "Space") {
+                event.preventDefault();
+                trocarCores();
+            }
+        });
+    </script>
+
+</body>
+</html>

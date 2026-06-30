@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades CSS</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            margin:40px;
+            line-height:1.6;
+        }
+
+        h1{
+            text-align:center;
+            color:darkblue;
+        }
+
+        h2{
+            color:#333;
+            margin-top:35px;
+        }
+
+        .caixa{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            margin-bottom:25px;
+            box-shadow:0 0 8px rgba(0,0,0,0.1);
+        }
+
+        .exemplo{
+            color:blue;
+            font-size:20px;
+        }
+
+        .p1{
+            color:red;
+            font-family:Arial;
+        }
+
+        .p2{
+            color:green;
+            font-family:"Courier New";
+        }
+
+        .p3{
+            color:purple;
+            font-family:Georgia;
+        }
+
+        .destaque1{
+            color:blue;
+            font-weight:bold;
+        }
+
+        .destaque2{
+            background:yellow;
+            color:black;
+            font-style:italic;
+        }
+
+        .destaque3{
+            color:darkred;
+            text-decoration:underline;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Atividades de CSS</h1>
+
+<div class="caixa">
+    <h2>✅ Atividade 1 – O que é uma regra CSS?</h2>
+
+    <p>
+        Uma regra CSS é um conjunto de instruções utilizado para definir a aparência
+        dos elementos de uma página HTML. Cada regra é formada por um
+        <strong>seletor</strong>, uma <strong>propriedade</strong> e um <strong>valor</strong>.
+    </p>
+
+    <h3>Exemplo:</h3>
+
+<pre>
+h1{
+    color: blue;
+}
+</pre>
+
+    <p>
+        <strong>Seletor:</strong> h1 <br>
+        <strong>Propriedade:</strong> color <br>
+        <strong>Valor:</strong> blue
+    </p>
+
+    <p class="exemplo">Este é um exemplo aplicado utilizando CSS.</p>
+</div>
+
+<div class="caixa">
+    <h2>✅ Atividade 2 – Página com título e parágrafos</h2>
+
+    <h1>Lorem Ipsum</h1>
+
+    <p class="p1">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        <span class="destaque1">Lorem</span> ipsum dolor sit amet,
+        consectetur adipiscing elit.
+    </p>
+
+    <p class="p2">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Integer nec odio. Praesent libero.
+        <span class="destaque2">Consectetur</span> adipiscing elit.
+    </p>
+
+    <p class="p3">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Sed cursus ante dapibus diam.
+        <span class="destaque3">Adipiscing</span> elit sed do eiusmod.
+    </p>
+</div>
+
+<div class="caixa">
+    <h2>✅ Atividade 3 – Como incluir CSS em documentos HTML?</h2>
+
+    <p>Existem três maneiras de incluir CSS em um documento HTML:</p>
+
+    <ol>
+        <li>
+            <strong>CSS Inline:</strong> utilizando o atributo <code>style</code> diretamente na tag.
+            <br><br>
+            Exemplo:
+            <pre>&lt;p style="color:red;"&gt;Texto&lt;/p&gt;</pre>
+        </li>
+
+        <li>
+            <strong>CSS Interno:</strong> utilizando a tag <code>&lt;style&gt;</code> dentro do
+            <code>&lt;head&gt;</code>.
+        </li>
+
+        <li>
+            <strong>CSS Externo:</strong> criando um arquivo <code>style.css</code> e ligando ao HTML com:
+            <pre>&lt;link rel="stylesheet" href="style.css"&gt;</pre>
+        </li>
+    </ol>
+
+</div>
+<h2>Respostas</h2>
+
+<p><b>Item 1 - Abacaxi</b></p>
+<p>
+Aplica a <b>Regra 1</b> (li { color:red; }), pois o elemento é apenas uma
+tag &lt;li&gt; e não possui classe nem id. <br>
+<b>Cor final:</b> Vermelho.
+</p>
+
+<hr>
+
+<p><b>Item 2 - Melão</b></p>
+<p>
+Aplica a <b>Regra 1</b> (li) e a <b>Regra 3</b> (.fruta). Como a classe possui
+maior especificidade que a tag, prevalece a Regra 3. <br>
+<b>Cor final:</b> Cinza.
+</p>
+
+<hr>
+
+<p><b>Item 3 - Pera</b></p>
+<p>
+Aplica as regras 1 (li), 3 (.fruta) e 6 (#lip2).
+O seletor por ID possui maior especificidade. <br>
+<b>Cor final:</b> Azul.
+</p>
+
+<hr>
+
+<p><b>Item 4 - Uva</b></p>
+<p>
+Aplica as regras 1 (li), 3 (.fruta), 6 (#lip3) e 7 (#lip3.fruta).
+A Regra 7 é mais específica porque combina ID e classe. <br>
+<b>Cor final:</b> Laranja.
+</p>
+
+<hr>
+
+<p><b>Item 5 - Maçã</b></p>
+<p>
+Aplica as regras 1 (li) e 3 (.fruta).
+Como a classe possui maior especificidade que a tag, vence a Regra 3. <br>
+<b>Cor final:</b> Cinza.
+</p>
+
+<hr>
+
+<p><b>Item 6 - Carne</b></p>
+<p>
+Aplica as regras 1 (li) e 2 (.churras).
+A classe possui maior especificidade que a tag. <br>
+<b>Cor final:</b> Verde.
+</p>
+
+<hr>
+
+<p><b>Item 7 - Linguiça</b></p>
+<p>
+Aplica as regras 1 (li), 2 (.churras) e 4 (li + li.churras).
+A Regra 4 é mais específica e também atende porque é um
+&lt;li&gt; logo após outro &lt;li&gt; com classe churras. <br>
+<b>Cor final:</b> Preto.
+</p>
+
+<hr>
+
+<p><b>Item 8 - Pão de alho</b></p>
+<p>
+Aplica as regras 1 (li), 2 (.churras), 4 (li + li.churras) e
+5 (.churras[draggable="true"]).
+A Regra 5 é mais específica porque utiliza classe e atributo,
+substituindo as anteriores. As regras 6, 7 e 8 não são aplicadas
+porque o elemento não possui os IDs correspondentes. <br>
+<b>Cor final:</b> Magenta.
+</p>
+
+</body>
+</html>

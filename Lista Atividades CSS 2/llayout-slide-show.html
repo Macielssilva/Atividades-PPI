@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria Flexbox</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f5f5f5;
+}
+
+.galeria{
+    width:95%;
+    height:80vh;
+    display:flex;
+    gap:12px;
+}
+
+.card{
+    flex:1;
+    position:relative;
+    overflow:hidden;
+    border-radius:35px;
+    transition:0.5s;
+    cursor:pointer;
+}
+
+.card:hover{
+    flex:5;
+}
+
+.galeria:hover .card:not(:hover){
+    flex:0.8;
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to top,
+    rgba(0,0,0,.65),
+    rgba(0,0,0,.15),
+    transparent);
+}
+
+/* Texto */
+
+.info{
+    position:absolute;
+    left:20px;
+    bottom:20px;
+    color:white;
+    z-index:2;
+
+    opacity:0;
+    transform:translateY(20px);
+    transition:.4s;
+
+    text-shadow:0 2px 8px rgba(0,0,0,.8);
+}
+
+.card:hover .info{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.info h2{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.info p{
+    font-size:14px;
+}
+
+/* Ícone */
+
+.icone{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+
+    width:45px;
+    height:45px;
+
+    background:white;
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:20px;
+
+    z-index:2;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="galeria">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900">
+
+        <div class="info">
+            <h2>Campo Verde</h2>
+            <p>Natureza tranquila</p>
+        </div>
+
+        <div class="icone">🌿</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=900">
+
+        <div class="info">
+            <h2>Lago Azul</h2>
+            <p>Paisagem natural</p>
+        </div>
+
+        <div class="icone">🌊</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900">
+
+        <div class="info">
+            <h2>Montanhas</h2>
+            <p>Aventura e liberdade</p>
+        </div>
+
+        <div class="icone">🏔️</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900">
+
+        <div class="info">
+            <h2>Floresta</h2>
+            <p>Caminhos naturais</p>
+        </div>
+
+        <div class="icone">🌲</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900">
+
+        <div class="info">
+            <h2>Cachoeira</h2>
+            <p>Água cristalina</p>
+        </div>
+
+        <div class="icone">💧</div>
+    </div>
+
+</div>
+
+</body>
+</html>

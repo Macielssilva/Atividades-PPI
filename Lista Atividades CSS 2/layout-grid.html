@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Layout</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:850px;
+    height:620px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1.5fr 1fr;
+    grid-template-rows:90px 90px 90px 90px;
+
+    gap:8px;
+}
+
+.box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+/* 1 */
+.box1{
+    grid-column:1/4;
+    background:#ffe19a;
+}
+
+/* 2 */
+.box2{
+    background:#ef4369;
+}
+
+/* 3 */
+.box3{
+    grid-column:2;
+    grid-row:2/4;
+    background:#ffe19a;
+}
+
+/* 4 */
+.box4{
+    background:#ef4369;
+}
+
+/* 5 */
+.box5{
+    grid-column:1;
+    grid-row:3/5;
+    background:#ffe19a;
+}
+
+/* 6 */
+.box6{
+    grid-column:3;
+    grid-row:3;
+    background:#ef4369;
+}
+
+/* 7 */
+.box7{
+    grid-column:2/4;
+    grid-row:4;
+    background:#ffe19a;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box box1">1</div>
+
+    <div class="box box2">2</div>
+
+    <div class="box box3">3</div>
+
+    <div class="box box4">4</div>
+
+    <div class="box box5">5</div>
+
+    <div class="box box6">6</div>
+
+    <div class="box box7">7</div>
+
+</div>
+
+</body>
+</html>

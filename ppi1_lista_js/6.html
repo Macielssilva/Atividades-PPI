@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Palíndromos</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 30px;
+        }
+
+        input{
+            padding: 8px;
+            width: 250px;
+        }
+
+        button{
+            padding: 10px 20px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        #resultado{
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Verificador de Palíndromos</h1>
+
+    <input type="text" id="palavra" placeholder="Digite uma palavra">
+
+    <br><br>
+
+    <button onclick="verificarPalindromo()">Verificar</button>
+
+    <div id="resultado"></div>
+
+    <script>
+
+        function verificarPalindromo(){
+
+            let palavra = document.getElementById("palavra").value.trim().toLowerCase();
+
+            if(palavra == ""){
+                alert("Digite uma palavra.");
+                return;
+            }
+
+            let invertida = palavra.split("").reverse().join("");
+
+            if(palavra === invertida){
+                document.getElementById("resultado").innerText =
+                    '"' + palavra + '" é um palíndromo.';
+            }else{
+                document.getElementById("resultado").innerText =
+                    '"' + palavra + '" não é um palíndromo.';
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Bandeiras</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:20px;
+}
+
+a{
+    margin-right:15px;
+}
+
+.bandeira{
+    width:300px;
+    height:180px;
+    border:1px solid black;
+    margin:20px 0;
+}
+
+/* ================= JAPÃO ================= */
+
+#japao.bandeira{
+    background:white;
+    position:relative;
+}
+
+#japao.bandeira > div.circulo{
+    width:100px;
+    height:100px;
+    background:red;
+    border-radius:50%;
+    position:absolute;
+    top:40px;
+    left:100px;
+}
+
+/* ================= ALEMANHA ================= */
+
+#alemanha.bandeira > div{
+    height:60px;
+}
+
+#alemanha.bandeira > div.preto{
+    background:black;
+}
+
+#alemanha.bandeira > div.vermelho{
+    background:red;
+}
+
+#alemanha.bandeira > div.amarelo{
+    background:gold;
+}
+
+/* ================= HOLANDA ================= */
+
+#holanda.bandeira > div{
+    height:60px;
+}
+
+#holanda.bandeira > div.vermelho{
+    background:#AE1C28;
+}
+
+#holanda.bandeira > div.branco{
+    background:white;
+}
+
+#holanda.bandeira > div.azul{
+    background:#21468B;
+}
+
+/* ================= ITÁLIA ================= */
+
+#italia.bandeira > div{
+    width:100px;
+    height:180px;
+    float:left;
+}
+
+#italia.bandeira > div.verde{
+    background:#009246;
+}
+
+#italia.bandeira > div.branco{
+    background:white;
+}
+
+#italia.bandeira > div.vermelho{
+    background:#CE2B37;
+}
+
+/* ================= BRASIL ================= */
+
+#brasil.bandeira{
+    background:#009B3A;
+    position:relative;
+    overflow:hidden;
+}
+
+#brasil.bandeira > div.losango{
+    width:150px;
+    height:150px;
+    background:#FFDF00;
+    position:absolute;
+    top:15px;
+    left:75px;
+    transform:rotate(45deg);
+}
+
+#brasil.bandeira > div.circulo{
+    width:90px;
+    height:90px;
+    background:#002776;
+    border-radius:50%;
+    position:absolute;
+    top:45px;
+    left:105px;
+    overflow:hidden;
+}
+
+#brasil.bandeira > div.circulo > div.faixa{
+    width:130px;
+    height:10px;
+    background:white;
+    position:absolute;
+    top:40px;
+    left:-20px;
+    transform:rotate(-15deg);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Bandeiras dos Países</h2>
+
+<a href="#japao">Bandeira Japão</a> |
+<a href="#alemanha">Bandeira Alemanha</a> |
+<a href="#holanda">Bandeira Holanda</a> |
+<a href="#italia">Bandeira Itália</a> |
+<a href="#brasil">Bandeira Brasil</a>
+
+<h3 id="japao-titulo">Japão</h3>
+
+<div class="bandeira" id="japao">
+    <div class="circulo"></div>
+</div>
+
+<h3>Alemanha</h3>
+
+<div class="bandeira" id="alemanha">
+    <div class="preto"></div>
+    <div class="vermelho"></div>
+    <div class="amarelo"></div>
+</div>
+
+<h3>Holanda</h3>
+
+<div class="bandeira" id="holanda">
+    <div class="vermelho"></div>
+    <div class="branco"></div>
+    <div class="azul"></div>
+</div>
+
+<h3>Itália</h3>
+
+<div class="bandeira" id="italia">
+    <div class="verde"></div>
+    <div class="branco"></div>
+    <div class="vermelho"></div>
+</div>
+
+<h3>Brasil</h3>
+
+<div class="bandeira" id="brasil">
+    <div class="losango"></div>
+
+    <div class="circulo">
+        <div class="faixa"></div>
+    </div>
+</div>
+
+</body>
+</html>
